@@ -1,5 +1,33 @@
 [
   {
+    "id": "aws-aws-xray-sdk-python-493",
+    "organization": "AWS",
+    "orgKey": "aws",
+    "organizationUrl": "https://github.com/aws",
+    "repository": "aws/aws-xray-sdk-python",
+    "repositoryUrl": "https://github.com/aws/aws-xray-sdk-python",
+    "prNumber": 493,
+    "title": "fix(core): handle non-iterable objects with __iter__ = None in metadata_to_dict",
+    "url": "https://github.com/aws/aws-xray-sdk-python/pull/493",
+    "status": "merged",
+    "statusLabel": "Merged",
+    "category": "BUG FIX",
+    "contribution": "Issue Description In Python, classes such as MySQLConnection (from mysql-connector-python) explicitly declare iter = None to mark instances as non-iterable according to Python's data model. When such an object was pas…",
+    "description": "Issue Description In Python, classes such as MySQLConnection (from mysql-connector-python) explicitly declare iter = None to mark instances as non-iterable according to Python's data model. When such an object was pas…",
+    "labels": [],
+    "date": "2026-12-01T00:33:42.000Z",
+    "mergedAt": "2026-12-01T00:33:42.000Z",
+    "displayDate": "Dec 1, 2026",
+    "isFeatured": false,
+    "theme": {
+      "accent": "#67E8F9",
+      "borderGlow": "rgba(103,232,249,0.28)",
+      "gradient": "from-cyan-500/10 via-sky-600/5 to-transparent",
+      "textColor": "text-cyan-300",
+      "badgeBg": "bg-cyan-500/10 border-cyan-500/30 text-cyan-300"
+    }
+  },
+  {
     "id": "reginald2005-agroyield-46",
     "organization": "Reginald2005",
     "orgKey": "reginald2005",
