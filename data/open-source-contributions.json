@@ -1,5 +1,63 @@
 [
   {
+    "id": "boeing-config-file-validator-722",
+    "organization": "Boeing",
+    "orgKey": "boeing",
+    "organizationUrl": "https://github.com/Boeing",
+    "repository": "Boeing/config-file-validator",
+    "repositoryUrl": "https://github.com/Boeing/config-file-validator",
+    "prNumber": 722,
+    "title": "fix(path): sanitize cache path host and improve cross-platform path handling",
+    "url": "https://github.com/Boeing/config-file-validator/pull/722",
+    "status": "merged",
+    "statusLabel": "Merged",
+    "category": "BUG FIX",
+    "contribution": "Description This pull request addresses cross-platform path handling issues affecting schema cache storage and path resolution on Windows systems.",
+    "description": "Description This pull request addresses cross-platform path handling issues affecting schema cache storage and path resolution on Windows systems.",
+    "labels": [
+      "OSS Community Contribution"
+    ],
+    "date": "2026-12-09T14:43:34.000Z",
+    "mergedAt": "2026-12-09T14:43:34.000Z",
+    "displayDate": "Dec 9, 2026",
+    "isFeatured": false,
+    "theme": {
+      "accent": "#67E8F9",
+      "borderGlow": "rgba(103,232,249,0.28)",
+      "gradient": "from-cyan-500/10 via-sky-600/5 to-transparent",
+      "textColor": "text-cyan-300",
+      "badgeBg": "bg-cyan-500/10 border-cyan-500/30 text-cyan-300"
+    }
+  },
+  {
+    "id": "openai-orchard-527",
+    "organization": "OpenAI",
+    "orgKey": "openai",
+    "organizationUrl": "https://github.com/openai",
+    "repository": "openai/orchard",
+    "repositoryUrl": "https://github.com/openai/orchard",
+    "prNumber": 527,
+    "title": "feat(context): add set and use aliases to context default command",
+    "url": "https://github.com/openai/orchard/pull/527",
+    "status": "merged",
+    "statusLabel": "Merged",
+    "category": "MAINTENANCE",
+    "contribution": "Addresses part of 312 by adding set and use command aliases to orchard context default NAME.",
+    "description": "Addresses part of 312 by adding set and use command aliases to orchard context default NAME.",
+    "labels": [],
+    "date": "2026-12-09T01:17:14.000Z",
+    "mergedAt": "2026-12-09T01:17:14.000Z",
+    "displayDate": "Dec 9, 2026",
+    "isFeatured": false,
+    "theme": {
+      "accent": "#67E8F9",
+      "borderGlow": "rgba(103,232,249,0.28)",
+      "gradient": "from-cyan-500/10 via-sky-600/5 to-transparent",
+      "textColor": "text-cyan-300",
+      "badgeBg": "bg-cyan-500/10 border-cyan-500/30 text-cyan-300"
+    }
+  },
+  {
     "id": "spotify-confidence-cli-133",
     "organization": "Spotify",
     "orgKey": "spotify",
