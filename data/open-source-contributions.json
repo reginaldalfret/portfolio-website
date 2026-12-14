@@ -1,5 +1,33 @@
 [
   {
+    "id": "ibm-sample-app-mod-53",
+    "organization": "IBM",
+    "orgKey": "ibm",
+    "organizationUrl": "https://github.com/IBM",
+    "repository": "IBM/sample-app-mod",
+    "repositoryUrl": "https://github.com/IBM/sample-app-mod",
+    "prNumber": 53,
+    "title": "fix(constants): correct spelling of Barcelona and San Francisco weather file constants",
+    "url": "https://github.com/IBM/sample-app-mod/pull/53",
+    "status": "merged",
+    "statusLabel": "Merged",
+    "category": "BUG FIX",
+    "contribution": "Description Fixes typos in constant names for city weather files: Rename BACELONAWEATHERFILE to BARCELONAWEATHERFILE in Constants.java Rename SANFRANCESCOWEATHERFILE to SANFRANCISCOWEATHERFILE in Constants.java Update…",
+    "description": "Description Fixes typos in constant names for city weather files: Rename BACELONAWEATHERFILE to BARCELONAWEATHERFILE in Constants.java Rename SANFRANCESCOWEATHERFILE to SANFRANCISCOWEATHERFILE in Constants.java Update…",
+    "labels": [],
+    "date": "2026-12-14T17:20:38.000Z",
+    "mergedAt": "2026-12-14T17:20:38.000Z",
+    "displayDate": "Dec 14, 2026",
+    "isFeatured": false,
+    "theme": {
+      "accent": "#67E8F9",
+      "borderGlow": "rgba(103,232,249,0.28)",
+      "gradient": "from-cyan-500/10 via-sky-600/5 to-transparent",
+      "textColor": "text-cyan-300",
+      "badgeBg": "bg-cyan-500/10 border-cyan-500/30 text-cyan-300"
+    }
+  },
+  {
     "id": "boeing-config-file-validator-722",
     "organization": "Boeing",
     "orgKey": "boeing",
