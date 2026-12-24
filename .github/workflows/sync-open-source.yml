@@ -5,6 +5,8 @@ on:
     - cron: "17 2 * * *"
   workflow_dispatch:
   push:
+    branches:
+      - main
     paths:
       - ".github/workflows/sync-open-source.yml"
       - "scripts/sync-open-source.mjs"
@@ -14,6 +16,7 @@ on:
       - "lib/openSourceContributions.ts"
       - "components/opensource/OpenSourceSection.tsx"
       - "package.json"
+      - "pnpm-lock.yaml"
 
 permissions:
   contents: write
@@ -26,7 +29,7 @@ jobs:
   sync:
     name: Verify and sync merged upstream PRs
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -36,25 +39,34 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Test contribution normalization and merge logic
-        run: npm run test:open-source
+      - name: Install the repository's pinned package manager
+        run: |
+          npm install --global pnpm@9.15.9
+          pnpm --version
 
-      - name: Install portfolio dependencies and validate the app
+      - name: Install locked portfolio dependencies
         if: github.event_name != 'schedule'
-        run: npm install --no-package-lock
+        run: pnpm install --frozen-lockfile
+
+      - name: Test contribution normalization and merge logic
+        run: pnpm run test:open-source
+
+      - name: Validate shared content
+        if: github.event_name != 'schedule'
+        run: pnpm run validate:content
 
       - name: Type-check portfolio
         if: github.event_name != 'schedule'
-        run: npm run typecheck
+        run: pnpm run typecheck
 
       - name: Build portfolio
         if: github.event_name != 'schedule'
-        run: npm run build
+        run: pnpm run build
 
       - name: Fetch and normalize merged PRs
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: npm run sync:open-source
+        run: pnpm run sync:open-source
 
       - name: Commit only if generated data changed
         run: |
