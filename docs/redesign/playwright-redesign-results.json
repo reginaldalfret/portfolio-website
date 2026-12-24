@@ -1,0 +1,129 @@
+{
+  "base": "http://localhost:4175",
+  "appRoutes": [
+    {
+      "route": "/",
+      "status": 200,
+      "h1": "Building things that probably shouldn't exist yet.",
+      "pageErrors": []
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "h1": "Reginald Alfret V",
+      "pageErrors": []
+    },
+    {
+      "route": "/lab",
+      "status": 200,
+      "h1": "⚡ 12 Stacks. 1 Product.",
+      "pageErrors": []
+    },
+    {
+      "route": "/projects/301-super-ai-agents",
+      "status": 200,
+      "h1": "301 Super AI Agents",
+      "pageErrors": []
+    },
+    {
+      "route": "/projects/ai-crop-recommendation",
+      "status": 200,
+      "h1": "AI Crop Recommendation",
+      "pageErrors": []
+    },
+    {
+      "route": "/projects/tor-unveil",
+      "status": 200,
+      "h1": "TOR-UNVEIL",
+      "pageErrors": []
+    }
+  ],
+  "stackRoutes": [
+    {
+      "route": "/stacks/nuxt",
+      "status": 200,
+      "pageErrors": []
+    },
+    {
+      "route": "/stacks/django",
+      "status": 200,
+      "pageErrors": []
+    },
+    {
+      "route": "/stacks/springboot",
+      "status": 200,
+      "pageErrors": []
+    },
+    {
+      "route": "/stacks/laravel",
+      "status": 200,
+      "pageErrors": []
+    },
+    {
+      "route": "/stacks/rails",
+      "status": 200,
+      "pageErrors": []
+    },
+    {
+      "route": "/stacks/angular",
+      "status": 200,
+      "pageErrors": []
+    },
+    {
+      "route": "/stacks/blazor",
+      "status": 200,
+      "pageErrors": []
+    },
+    {
+      "route": "/stacks/buffalo",
+      "status": 200,
+      "pageErrors": []
+    },
+    {
+      "route": "/stacks/leptos",
+      "status": 200,
+      "pageErrors": []
+    },
+    {
+      "route": "/stacks/jaspr",
+      "status": 200,
+      "pageErrors": []
+    },
+    {
+      "route": "/stacks/vapor",
+      "status": 200,
+      "pageErrors": []
+    }
+  ],
+  "themeToggleOk": true,
+  "filterOk": true,
+  "prSearchOk": true,
+  "labStacksFound": 12,
+  "viewports": [
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "horizontalOverflow": false
+    }
+  ],
+  "screenshots": [
+    "C:\\Users\\ASUS\\.gemini\\antigravity\\brain\\c5e60207-6166-497a-abbb-dba7bb4eaf65\\redesign_desktop_dark.png",
+    "C:\\Users\\ASUS\\.gemini\\antigravity\\brain\\c5e60207-6166-497a-abbb-dba7bb4eaf65\\redesign_desktop_light.png",
+    "C:\\Users\\ASUS\\.gemini\\antigravity\\brain\\c5e60207-6166-497a-abbb-dba7bb4eaf65\\redesign_lab_dark.png",
+    "C:\\Users\\ASUS\\.gemini\\antigravity\\brain\\c5e60207-6166-497a-abbb-dba7bb4eaf65\\redesign_tablet_dark.png",
+    "C:\\Users\\ASUS\\.gemini\\antigravity\\brain\\c5e60207-6166-497a-abbb-dba7bb4eaf65\\redesign_mobile_dark.png"
+  ]
+}

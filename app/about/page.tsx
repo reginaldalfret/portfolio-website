@@ -97,7 +97,7 @@ export default function AboutPage() {
       />
 
       {/* Top Header / Breadcrumbs */}
-      <header className="fixed top-0 inset-x-0 z-50 glass-1 border-b border-white/10 backdrop-blur-xl">
+      <header className="sticky top-12 z-40 glass-1 border-b border-[var(--glass-border)] backdrop-blur-xl">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
           <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs sm:text-sm font-mono">
             <Link

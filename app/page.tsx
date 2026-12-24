@@ -1,10 +1,10 @@
 import React from "react";
-import { ResumePortfolio } from "@/components/resume/ResumePortfolio";
+import { WorkstationHome } from "@/components/os/WorkstationHome";
 
 export default function Home() {
   return (
-    <main className="w-full min-h-screen bg-[#050505]">
-      <ResumePortfolio />
+    <main className="relative z-10 w-full min-h-screen">
+      <WorkstationHome />
     </main>
   );
 }

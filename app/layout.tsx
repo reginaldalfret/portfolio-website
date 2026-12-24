@@ -4,6 +4,9 @@ import { SmoothScroll } from "@/components/layout/SmoothScroll";
 import { AmbientLighting } from "@/components/ui/AmbientLighting";
 import { NoiseOverlay } from "@/components/ui/NoiseOverlay";
 import { GoogleAnalytics } from "@/components/layout/GoogleAnalytics";
+import { ThemeProvider } from "@/components/os/ThemeProvider";
+import { MenuBar } from "@/components/os/MenuBar";
+import { Dock } from "@/components/os/Dock";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://reginaldalfret.tech"),
@@ -236,20 +239,29 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className="dark scroll-smooth">
+    <html lang="en" className="dark scroll-smooth" suppressHydrationWarning>
       <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var t=localStorage.getItem('ra-workstation-theme');if(t==='light'||t==='dark'){document.documentElement.classList.remove('dark','light');document.documentElement.classList.add(t);}}catch(e){}})();`,
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="bg-[#050505] text-neutral-100 antialiased selection:bg-cyan-500/20 selection:text-cyan-200">
-        <NoiseOverlay />
-        <AmbientLighting />
-        <SmoothScroll>{children}</SmoothScroll>
-        {process.env.NEXT_PUBLIC_GA_ID ? (
-          <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />
-        ) : null}
+      <body className="theme-adaptive bg-[var(--bg-base)] text-[var(--text-primary)] antialiased selection:bg-[#00E5FF]/25 selection:text-[var(--text-primary)]">
+        <ThemeProvider>
+          <NoiseOverlay />
+          <AmbientLighting />
+          <MenuBar />
+          <SmoothScroll>{children}</SmoothScroll>
+          <Dock />
+          {process.env.NEXT_PUBLIC_GA_ID ? (
+            <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />
+          ) : null}
+        </ThemeProvider>
       </body>
     </html>
   );
