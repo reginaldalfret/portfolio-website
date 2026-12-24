@@ -32,6 +32,26 @@ const nextConfig = {
       },
     ];
   },
+  // Vercel's headers from vercel.json are moved here because Cloudflare
+  // does not read vercel.json. Keep WebAssembly MIME types explicit.
+  async headers() {
+    return [
+      {
+        source: "/stacks/leptos/:path*.wasm",
+        headers: [
+          { key: "Content-Type", value: "application/wasm" },
+          {
+            key: "Cache-Control",
+            value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
+      {
+        source: "/stacks/blazor/:path*.wasm",
+        headers: [{ key: "Content-Type", value: "application/wasm" }],
+      },
+    ];
+  },
 };
 
 export default nextConfig;
