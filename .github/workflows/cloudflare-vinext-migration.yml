@@ -8,8 +8,12 @@ on:
       - "app/**"
       - "components/**"
       - "data/**"
+      - "lib/**"
       - "public/**"
+      - "scripts/**"
       - "next.config.mjs"
+      - "vite.config.ts"
+      - "cloudflare.config.ts"
       - "package.json"
       - "pnpm-lock.yaml"
       - "tsconfig.json"
@@ -17,10 +21,10 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: cloudflare-vinext-migration
+  group: cloudflare-vinext-migration-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -33,7 +37,6 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: migration/cloudflare-workers-vinext
-          fetch-depth: 0
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -46,68 +49,39 @@ jobs:
           pnpm --version
 
       - name: Install locked portfolio dependencies
-        run: pnpm install --frozen-lockfile --no-fund
+        run: pnpm install --frozen-lockfile
 
-      - name: Verify current contribution data and content
+      - name: Verify open-source contribution tests and content validation
         run: |
           pnpm run test:open-source
           pnpm run validate:content
           pnpm run typecheck
 
-      - name: Verify current Next.js production build
+      - name: Verify original Next.js production build
         run: pnpm run build
 
-      - name: Check vinext compatibility before initialization
-        run: npx --yes vinext check
+      - name: Check vinext compatibility
+        run: pnpm exec vinext check
 
-      - name: Initialize Cloudflare Workers deployment with vinext
-        run: >-
-          npx --yes vinext init
-          --platform=cloudflare
-          --name=reginaldalfret-portfolio
-          --cdn-cache=none
-          --data-cache=none
-          --image-optimization=none
-
-      - name: Add generated Cloudflare types and ignore build output
-        run: |
-          node --input-type=module <<'NODE'
-          import fs from "node:fs";
-          const tsconfig = JSON.parse(fs.readFileSync("tsconfig.json", "utf8"));
-          tsconfig.include ??= [];
-          if (!tsconfig.include.includes(".cloudflare/types")) {
-            tsconfig.include.push(".cloudflare/types");
-          }
-          fs.writeFileSync("tsconfig.json", JSON.stringify(tsconfig, null, 2) + "\n");
-
-          const gitignorePath = ".gitignore";
-          let gitignore = fs.readFileSync(gitignorePath, "utf8");
-          const required = [".cloudflare/", ".vinext/", "dist/", ".wrangler/"];
-          for (const entry of required) {
-            if (!gitignore.split(/\r?\n/).includes(entry)) {
-              gitignore += (gitignore.endsWith("\n") ? "" : "\n") + entry + "\n";
-            }
-          }
-          fs.writeFileSync(gitignorePath, gitignore);
-          NODE
-
-      - name: Build the vinext Cloudflare Worker
+      - name: Build vinext Cloudflare Worker
         run: pnpm run build:vinext
 
-      - name: Re-run TypeScript checks after Worker type generation
-        run: pnpm run typecheck
-
-      - name: Verify the original Next.js build remains available
-        run: pnpm run build
-
-      - name: Commit generated Cloudflare source configuration to the migration branch
+      - name: Generate Cloudflare Worker types and re-run TypeScript checks
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- package.json pnpm-lock.yaml next.config.mjs .gitignore tsconfig.json vite.config.ts cloudflare.config.ts wrangler.jsonc worker-configuration.d.ts
-          if git diff --cached --quiet; then
-            echo "No generated migration changes to commit."
-            exit 0
-          fi
-          git commit -m "build: initialize Cloudflare Workers deployment with vinext"
-          git push origin HEAD:migration/cloudflare-workers-vinext
+          pnpm exec cf workers types
+          pnpm run typecheck
+
+      - name: Deploy Cloudflare Workers preview (when credentials are configured)
+        if: env.CLOUDFLARE_API_TOKEN != '' && env.CLOUDFLARE_ACCOUNT_ID != ''
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: pnpm run deploy:vinext
+
+      - name: Report missing deployment credentials
+        if: env.CLOUDFLARE_API_TOKEN == '' || env.CLOUDFLARE_ACCOUNT_ID == ''
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          echo "Cloudflare preview deployment skipped: CLOUDFLARE_API_TOKEN and/or CLOUDFLARE_ACCOUNT_ID repository secrets are not configured."

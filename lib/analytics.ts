@@ -1,5 +1,3 @@
-import { sendGAEvent } from "@next/third-parties/google";
-
 /**
  * Portfolio Analytics Integration
  * Strict Privacy: No PII (names, emails, phone numbers, IP addresses) is ever transmitted.
@@ -22,8 +20,10 @@ export function trackEvent(action: string, params?: Record<string, any>) {
       return;
     }
 
-    // 2. Next.js third-parties helper fallback
-    sendGAEvent("event", action, params || {});
+    // 2. dataLayer queue fallback (mirrors @next/third-parties/google sendGAEvent)
+    const w = window as any;
+    w.dataLayer = w.dataLayer || [];
+    w.dataLayer.push(["event", action, params || {}]);
   } catch {
     // Silently continue so analytics never disrupts the UI or animations
   }

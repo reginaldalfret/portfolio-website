@@ -3,7 +3,7 @@ import "@/styles/globals.css";
 import { SmoothScroll } from "@/components/layout/SmoothScroll";
 import { AmbientLighting } from "@/components/ui/AmbientLighting";
 import { NoiseOverlay } from "@/components/ui/NoiseOverlay";
-import { GoogleAnalytics } from "@next/third-parties/google";
+import { GoogleAnalytics } from "@/components/layout/GoogleAnalytics";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://reginaldalfret.tech"),

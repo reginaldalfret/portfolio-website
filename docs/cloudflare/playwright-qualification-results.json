@@ -1,0 +1,439 @@
+{
+  "timestamp": "2026-12-24T13:28:48.587Z",
+  "workerBase": "http://localhost:4173",
+  "vercelBase": "https://reginaldalfret.tech",
+  "workerAppRoutes": [
+    {
+      "route": "/",
+      "status": 200,
+      "wallMs": 593,
+      "ttfbMs": 87,
+      "dclMs": 175,
+      "loadMs": 520,
+      "fcpMs": null,
+      "transferBytes": 170638,
+      "seo": {
+        "title": "Reginald Alfret V — Open-Source Contributor · AI & DS Engineer · Software Developer",
+        "descLen": 137,
+        "canonical": "https://reginaldalfret.tech",
+        "ogTitle": "Reginald Alfret V — Open-Source Contributor · AI & DS Engineer · Software Developer",
+        "twitterCard": "summary_large_image",
+        "jsonLdCount": 1,
+        "h1": "REGINALD ALFRET V"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "wallMs": 484,
+      "ttfbMs": 13,
+      "dclMs": 56,
+      "loadMs": 143,
+      "fcpMs": null,
+      "transferBytes": 90167,
+      "seo": {
+        "title": "About Reginald Alfret V — Open-Source Contributor · AI & DS Engineer · Software Developer",
+        "descLen": 216,
+        "canonical": "https://reginaldalfret.tech/about",
+        "ogTitle": "About Reginald Alfret V — Open-Source Contributor · AI & DS Engineer · Software Developer",
+        "twitterCard": "summary_large_image",
+        "jsonLdCount": 2,
+        "h1": "Reginald Alfret V"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/lab",
+      "status": 200,
+      "wallMs": 710,
+      "ttfbMs": 17,
+      "dclMs": 289,
+      "loadMs": 328,
+      "fcpMs": null,
+      "transferBytes": 84437,
+      "seo": {
+        "title": "12 Stacks. 1 Product. — Polyglot Engineering Lab | Reginald Alfret",
+        "descLen": 238,
+        "canonical": "https://reginaldalfret.tech/lab",
+        "ogTitle": "12 Stacks. 1 Product. — Polyglot Engineering Lab",
+        "twitterCard": "summary_large_image",
+        "jsonLdCount": 1,
+        "h1": "⚡ 12 Stacks. 1 Product."
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/projects/301-super-ai-agents",
+      "status": 200,
+      "wallMs": 464,
+      "ttfbMs": 13,
+      "dclMs": 51,
+      "loadMs": 125,
+      "fcpMs": null,
+      "transferBytes": 71552,
+      "seo": {
+        "title": "301 Super AI Agents — Sovereign Multi-Agent AI Platform | Reginald Alfret V",
+        "descLen": 229,
+        "canonical": "https://reginaldalfret.tech/projects/301-super-ai-agents",
+        "ogTitle": "301 Super AI Agents — Sovereign Multi-Agent AI Platform | Reginald Alfret V",
+        "twitterCard": "summary_large_image",
+        "jsonLdCount": 2,
+        "h1": "301 Super AI Agents"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/projects/ai-crop-recommendation",
+      "status": 200,
+      "wallMs": 493,
+      "ttfbMs": 16,
+      "dclMs": 79,
+      "loadMs": 94,
+      "fcpMs": 140,
+      "transferBytes": 69975,
+      "seo": {
+        "title": "AI Crop Recommendation — Agri-Intelligence Engine | Reginald Alfret V",
+        "descLen": 212,
+        "canonical": "https://reginaldalfret.tech/projects/ai-crop-recommendation",
+        "ogTitle": "AI Crop Recommendation — Agri-Intelligence Engine | Reginald Alfret V",
+        "twitterCard": "summary_large_image",
+        "jsonLdCount": 2,
+        "h1": "AI Crop Recommendation"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "http://localhost:4173/?_rsc=7eT-MgwK83Ek76dn",
+          "failure": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "route": "/projects/tor-unveil",
+      "status": 200,
+      "wallMs": 495,
+      "ttfbMs": 11,
+      "dclMs": 75,
+      "loadMs": 99,
+      "fcpMs": 104,
+      "transferBytes": 69856,
+      "seo": {
+        "title": "TOR-UNVEIL — Dark Web AI Cybercriminal Tracker | Reginald Alfret V",
+        "descLen": 220,
+        "canonical": "https://reginaldalfret.tech/projects/tor-unveil",
+        "ogTitle": "TOR-UNVEIL — Dark Web AI Cybercriminal Tracker | Reginald Alfret V",
+        "twitterCard": "summary_large_image",
+        "jsonLdCount": 2,
+        "h1": "TOR-UNVEIL"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    }
+  ],
+  "vercelAppRoutes": [
+    {
+      "route": "/",
+      "status": 200,
+      "wallMs": 1175,
+      "ttfbMs": 47,
+      "dclMs": 767,
+      "loadMs": 767,
+      "fcpMs": 772,
+      "transferBytes": 33792,
+      "seo": {
+        "title": "Reginald Alfret V — Open-Source Contributor · AI & DS Engineer · Software Developer",
+        "descLen": 137,
+        "canonical": "https://reginaldalfret.tech",
+        "ogTitle": "Reginald Alfret V — Open-Source Contributor · AI & DS Engineer · Software Developer",
+        "twitterCard": "summary_large_image",
+        "jsonLdCount": 1,
+        "h1": "REGINALD ALFRET V"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "wallMs": 777,
+      "ttfbMs": 50,
+      "dclMs": 369,
+      "loadMs": 455,
+      "fcpMs": 472,
+      "transferBytes": 15459,
+      "seo": {
+        "title": "About Reginald Alfret V — Open-Source Contributor · AI & DS Engineer · Software Developer",
+        "descLen": 216,
+        "canonical": "https://reginaldalfret.tech/about",
+        "ogTitle": "About Reginald Alfret V — Open-Source Contributor · AI & DS Engineer · Software Developer",
+        "twitterCard": "summary_large_image",
+        "jsonLdCount": 2,
+        "h1": "Reginald Alfret V"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/lab",
+      "status": 200,
+      "wallMs": 846,
+      "ttfbMs": 64,
+      "dclMs": 436,
+      "loadMs": 521,
+      "fcpMs": 492,
+      "transferBytes": 10324,
+      "seo": {
+        "title": "12 Stacks. 1 Product. — Polyglot Engineering Lab | Reginald Alfret",
+        "descLen": 238,
+        "canonical": "https://reginaldalfret.tech/lab",
+        "ogTitle": "12 Stacks. 1 Product. — Polyglot Engineering Lab",
+        "twitterCard": "summary_large_image",
+        "jsonLdCount": 1,
+        "h1": "⚡ 12 Stacks. 1 Product."
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/projects/301-super-ai-agents",
+      "status": 200,
+      "wallMs": 743,
+      "ttfbMs": 52,
+      "dclMs": 329,
+      "loadMs": 411,
+      "fcpMs": 376,
+      "transferBytes": 12647,
+      "seo": {
+        "title": "301 Super AI Agents — Sovereign Multi-Agent AI Platform | Reginald Alfret V",
+        "descLen": 229,
+        "canonical": "https://reginaldalfret.tech/projects/301-super-ai-agents",
+        "ogTitle": "301 Super AI Agents — Sovereign Multi-Agent AI Platform | Reginald Alfret V",
+        "twitterCard": "summary_large_image",
+        "jsonLdCount": 2,
+        "h1": "301 Super AI Agents"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/projects/ai-crop-recommendation",
+      "status": 200,
+      "wallMs": 734,
+      "ttfbMs": 50,
+      "dclMs": 315,
+      "loadMs": 377,
+      "fcpMs": 356,
+      "transferBytes": 12659,
+      "seo": {
+        "title": "AI Crop Recommendation — Agri-Intelligence Engine | Reginald Alfret V",
+        "descLen": 212,
+        "canonical": "https://reginaldalfret.tech/projects/ai-crop-recommendation",
+        "ogTitle": "AI Crop Recommendation — Agri-Intelligence Engine | Reginald Alfret V",
+        "twitterCard": "summary_large_image",
+        "jsonLdCount": 2,
+        "h1": "AI Crop Recommendation"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/projects/tor-unveil",
+      "status": 200,
+      "wallMs": 742,
+      "ttfbMs": 48,
+      "dclMs": 327,
+      "loadMs": 385,
+      "fcpMs": 368,
+      "transferBytes": 12584,
+      "seo": {
+        "title": "TOR-UNVEIL — Dark Web AI Cybercriminal Tracker | Reginald Alfret V",
+        "descLen": 220,
+        "canonical": "https://reginaldalfret.tech/projects/tor-unveil",
+        "ogTitle": "TOR-UNVEIL — Dark Web AI Cybercriminal Tracker | Reginald Alfret V",
+        "twitterCard": "summary_large_image",
+        "jsonLdCount": 2,
+        "h1": "TOR-UNVEIL"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    }
+  ],
+  "workerStackRoutes": [
+    {
+      "route": "/stacks/nuxt",
+      "status": 200,
+      "wallMs": 1639,
+      "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Nuxt 3 & Vue 3)",
+      "consoleErrors": [
+        "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
+      ],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/stacks/django",
+      "status": 200,
+      "wallMs": 656,
+      "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Django 6 & Python 3.13)",
+      "consoleErrors": [
+        "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
+      ],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/stacks/springboot",
+      "status": 200,
+      "wallMs": 614,
+      "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Spring Boot 3 & Java 21)",
+      "consoleErrors": [
+        "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
+      ],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/stacks/laravel",
+      "status": 200,
+      "wallMs": 612,
+      "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Laravel 11/12 & PHP 8.4)",
+      "consoleErrors": [
+        "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
+      ],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/stacks/rails",
+      "status": 200,
+      "wallMs": 627,
+      "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Ruby on Rails 8 & Ruby 3.4)",
+      "consoleErrors": [
+        "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
+      ],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/stacks/angular",
+      "status": 200,
+      "wallMs": 631,
+      "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Angular 19/22 & TypeScript 6.0)",
+      "consoleErrors": [
+        "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
+      ],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/stacks/blazor",
+      "status": 200,
+      "wallMs": 596,
+      "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Blazor .NET 8 WASM & C#)",
+      "consoleErrors": [
+        "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
+      ],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/stacks/buffalo",
+      "status": 200,
+      "wallMs": 631,
+      "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Go Buffalo & Go 1.27)",
+      "consoleErrors": [
+        "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
+      ],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/stacks/leptos",
+      "status": 200,
+      "wallMs": 626,
+      "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Rust Leptos 0.7 & WASM)",
+      "consoleErrors": [
+        "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
+      ],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/stacks/jaspr",
+      "status": 200,
+      "wallMs": 598,
+      "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Jaspr & Dart Web 3.13)",
+      "consoleErrors": [
+        "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
+      ],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/stacks/vapor",
+      "status": 200,
+      "wallMs": 594,
+      "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Vapor 4 & Swift 6.0)",
+      "consoleErrors": [
+        "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
+      ],
+      "pageErrors": [],
+      "failedRequests": []
+    }
+  ],
+  "labInteraction": {
+    "iframes": 0,
+    "stackMentionCount": 12,
+    "stackMentions": [
+      "Next.js",
+      "Nuxt",
+      "Django",
+      "Spring Boot",
+      "Laravel",
+      "Rails",
+      "Angular",
+      "Blazor",
+      "Buffalo",
+      "Leptos",
+      "Jaspr",
+      "Vapor"
+    ]
+  },
+  "viewports": [
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "horizontalOverflow": false
+    }
+  ]
+}
