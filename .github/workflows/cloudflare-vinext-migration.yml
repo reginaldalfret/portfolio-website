@@ -11,6 +11,7 @@ on:
       - "public/**"
       - "next.config.mjs"
       - "package.json"
+      - "pnpm-lock.yaml"
       - "tsconfig.json"
       - ".github/workflows/cloudflare-vinext-migration.yml"
   workflow_dispatch:
@@ -24,7 +25,6 @@ concurrency:
 
 jobs:
   qualify:
-    # The bot commit below should not start a second qualification run.
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -40,17 +40,22 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Install current portfolio dependencies
-        run: npm install --no-audit --no-fund
+      - name: Install the repository's pinned package manager
+        run: |
+          npm install --global pnpm@9.15.9
+          pnpm --version
+
+      - name: Install locked portfolio dependencies
+        run: pnpm install --frozen-lockfile --no-fund
 
       - name: Verify current contribution data and content
         run: |
-          npm run test:open-source
-          npm run validate:content
-          npm run typecheck
+          pnpm run test:open-source
+          pnpm run validate:content
+          pnpm run typecheck
 
       - name: Verify current Next.js production build
-        run: npm run build
+        run: pnpm run build
 
       - name: Check vinext compatibility before initialization
         run: npx --yes vinext check
@@ -64,7 +69,7 @@ jobs:
           --data-cache=none
           --image-optimization=none
 
-      - name: Add generated Cloudflare type directory to TypeScript and ignore build output
+      - name: Add generated Cloudflare types and ignore build output
         run: |
           node --input-type=module <<'NODE'
           import fs from "node:fs";
@@ -87,19 +92,19 @@ jobs:
           NODE
 
       - name: Build the vinext Cloudflare Worker
-        run: npm run build:vinext
+        run: pnpm run build:vinext
 
       - name: Re-run TypeScript checks after Worker type generation
-        run: npm run typecheck
+        run: pnpm run typecheck
 
       - name: Verify the original Next.js build remains available
-        run: npm run build
+        run: pnpm run build
 
       - name: Commit generated Cloudflare source configuration to the migration branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add package.json package-lock.json next.config.mjs .gitignore tsconfig.json vite.config.ts cloudflare.config.ts
+          git add -A -- package.json pnpm-lock.yaml next.config.mjs .gitignore tsconfig.json vite.config.ts cloudflare.config.ts wrangler.jsonc worker-configuration.d.ts
           if git diff --cached --quiet; then
             echo "No generated migration changes to commit."
             exit 0
