@@ -50,6 +50,19 @@ const nextConfig = {
         source: "/stacks/blazor/:path*.wasm",
         headers: [{ key: "Content-Type", value: "application/wasm" }],
       },
+      {
+        source: "/((?!_next/static|stacks/leptos).*)",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=0, must-revalidate",
+          },
+          {
+            key: "Cloudflare-CDN-Cache-Control",
+            value: "public, max-age=300, stale-while-revalidate=86400",
+          },
+        ],
+      },
     ];
   },
 };

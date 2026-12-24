@@ -1,0 +1,509 @@
+{
+  "zone": {
+    "id": "6223bc855c06533945e0486a5d1a7c1f",
+    "name": "reginaldalfret.tech",
+    "status": "active",
+    "name_servers": [
+      "nelly.ns.cloudflare.com",
+      "rustam.ns.cloudflare.com"
+    ]
+  },
+  "dns_count": 28,
+  "dns_records": [
+    {
+      "id": "14b3bccc05696623d92f49c1c390bd5e",
+      "name": "100-ai-agents.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "cb2f6a88-1d52-475e-83ae-e0ff2095baa7.cfargotunnel.com",
+      "proxiable": true,
+      "proxied": true,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-08-13T16:00:25.841465Z",
+      "modified_on": "2026-08-13T16:00:25.841465Z"
+    },
+    {
+      "id": "1fb2cd127976c4974fa4b562c54a1e83",
+      "name": "accounts.truprove.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "accounts.clerk.services",
+      "proxiable": true,
+      "proxied": false,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-12-08T15:39:48.215903Z",
+      "modified_on": "2026-12-08T15:39:48.215903Z"
+    },
+    {
+      "id": "dfa2832e4356064393ed88ecbdb895a4",
+      "name": "approvalflow.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "68ed2dc1-dd09-45ee-b538-21d694e3b5a5.cfargotunnel.com",
+      "proxiable": true,
+      "proxied": true,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-10-24T15:54:46.805883Z",
+      "modified_on": "2026-10-24T15:54:46.805883Z"
+    },
+    {
+      "id": "23505ca1430519f8e34e8c205836654c",
+      "name": "clerk.truprove.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "frontend-api.clerk.services",
+      "proxiable": true,
+      "proxied": false,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-12-08T15:39:24.610621Z",
+      "modified_on": "2026-12-08T15:39:24.610621Z"
+    },
+    {
+      "id": "22ea82ab76658af52c714831536ac80b",
+      "name": "clk2._domainkey.truprove.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "dkim2.81w0mxfqxsvj.clerk.services",
+      "proxiable": true,
+      "proxied": false,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-12-08T15:40:28.695094Z",
+      "modified_on": "2026-12-08T15:40:28.695094Z"
+    },
+    {
+      "id": "6869bbd667bf5d4e1b88936b1a219deb",
+      "name": "clk._domainkey.truprove.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "dkim1.81w0mxfqxsvj.clerk.services",
+      "proxiable": true,
+      "proxied": false,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-12-08T15:40:18.050573Z",
+      "modified_on": "2026-12-08T15:40:18.050573Z"
+    },
+    {
+      "id": "c9006e996714bda1f85f4b119e534c2d",
+      "name": "clkmail.truprove.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "mail.81w0mxfqxsvj.clerk.services",
+      "proxiable": true,
+      "proxied": false,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-12-08T15:39:58.341536Z",
+      "modified_on": "2026-12-08T15:39:58.341536Z"
+    },
+    {
+      "id": "50b60642708f062bfc205ab93f25ff29",
+      "name": "frauddetection.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "68ed2dc1-dd09-45ee-b538-21d694e3b5a5.cfargotunnel.com",
+      "proxiable": true,
+      "proxied": true,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-08-19T13:10:47.668883Z",
+      "modified_on": "2026-08-19T13:10:47.668883Z"
+    },
+    {
+      "id": "ce020c22e3e44a6dcc4c25282a2fc854",
+      "name": "pricelist.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "68ed2dc1-dd09-45ee-b538-21d694e3b5a5.cfargotunnel.com",
+      "proxiable": true,
+      "proxied": true,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-08-17T08:27:26.834381Z",
+      "modified_on": "2026-08-17T08:27:26.834381Z"
+    },
+    {
+      "id": "731be42a443213cb82e57517c4f4f842",
+      "name": "reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "ea9092ea364993eb.vercel-dns-017.com",
+      "proxiable": true,
+      "proxied": false,
+      "ttl": 600,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-09-17T11:12:32.308622Z",
+      "modified_on": "2026-09-17T11:12:32.308622Z"
+    },
+    {
+      "id": "b96decb2839d2978459e7db62140c17a",
+      "name": "rsend.mail.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "rsend-apne1.forge.rmta.net",
+      "proxiable": true,
+      "proxied": false,
+      "ttl": 3600,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-12-08T10:08:12.207658Z",
+      "modified_on": "2026-12-08T10:08:12.207658Z"
+    },
+    {
+      "id": "5237a90fc0254e83c1f766b0c1b96947",
+      "name": "send.mail.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "send.forge.rmta.net",
+      "proxiable": true,
+      "proxied": false,
+      "ttl": 3600,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-12-08T10:08:12.301833Z",
+      "modified_on": "2026-12-08T10:08:12.301833Z"
+    },
+    {
+      "id": "5ed0f106b512d9077a5573daa0fe7bb3",
+      "name": "smartauto.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "68ed2dc1-dd09-45ee-b538-21d694e3b5a5.cfargotunnel.com",
+      "proxiable": true,
+      "proxied": true,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-08-19T07:35:27.979393Z",
+      "modified_on": "2026-08-19T07:35:27.979393Z"
+    },
+    {
+      "id": "e66cf83ba8ea36e3178704f11126f61c",
+      "name": "smartauto.reginald.tech.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "68ed2dc1-dd09-45ee-b538-21d694e3b5a5.cfargotunnel.com",
+      "proxiable": true,
+      "proxied": true,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-08-19T07:35:25.948928Z",
+      "modified_on": "2026-08-19T07:35:25.948928Z"
+    },
+    {
+      "id": "414b30b346bd99436afebcc7542aa06f",
+      "name": "staging-truprove.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "756479ab-e9a1-444a-a7b2-8d2f78cde938.cfargotunnel.com",
+      "proxiable": true,
+      "proxied": true,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-11-17T09:07:37.331328Z",
+      "modified_on": "2026-11-17T09:07:37.331328Z"
+    },
+    {
+      "id": "c80c3115df9cb28ef996b9f938fb3f27",
+      "name": "staging.truprove.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "68ed2dc1-dd09-45ee-b538-21d694e3b5a5.cfargotunnel.com",
+      "proxiable": true,
+      "proxied": true,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-11-17T08:56:41.191583Z",
+      "modified_on": "2026-11-17T08:56:41.191583Z"
+    },
+    {
+      "id": "1441423cbae08ade2c4d39ffb1d68812",
+      "name": "superai.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "68ed2dc1-dd09-45ee-b538-21d694e3b5a5.cfargotunnel.com",
+      "proxiable": true,
+      "proxied": true,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-09-07T06:11:05.209433Z",
+      "modified_on": "2026-09-07T06:11:05.209433Z"
+    },
+    {
+      "id": "25ce219b756f88a1580b0156302a13a1",
+      "name": "trademoniter.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "68ed2dc1-dd09-45ee-b538-21d694e3b5a5.cfargotunnel.com",
+      "proxiable": true,
+      "proxied": true,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-09-17T07:15:23.667354Z",
+      "modified_on": "2026-09-17T07:15:23.667354Z"
+    },
+    {
+      "id": "352b52b2c1a4e3e678619c6255302280",
+      "name": "truprove.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "756479ab-e9a1-444a-a7b2-8d2f78cde938.cfargotunnel.com",
+      "proxiable": true,
+      "proxied": true,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-11-17T09:07:35.632195Z",
+      "modified_on": "2026-11-17T09:07:35.632195Z"
+    },
+    {
+      "id": "557686987abeebfa7a1578e6cf8d2707",
+      "name": "verifyai.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "68ed2dc1-dd09-45ee-b538-21d694e3b5a5.cfargotunnel.com",
+      "proxiable": true,
+      "proxied": true,
+      "ttl": 1,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-10-24T15:54:10.521318Z",
+      "modified_on": "2026-10-24T15:54:10.521318Z"
+    },
+    {
+      "id": "91a3df167d4408497bfe745b970a1d65",
+      "name": "www.reginaldalfret.tech",
+      "type": "CNAME",
+      "content": "ea9092ea364993eb.vercel-dns-017.com",
+      "proxiable": true,
+      "proxied": false,
+      "ttl": 600,
+      "settings": {
+        "flatten_cname": false
+      },
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-09-18T06:15:57.05418Z",
+      "modified_on": "2026-09-18T06:15:57.05418Z"
+    },
+    {
+      "id": "9115253f5528b5b1fbe8b6c65721ceb7",
+      "name": "mail.reginaldalfret.tech",
+      "type": "MX",
+      "content": "receive-apne1.forge.rmta.net",
+      "priority": 10,
+      "proxiable": false,
+      "proxied": false,
+      "ttl": 1,
+      "settings": {},
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-12-08T10:16:40.919646Z",
+      "modified_on": "2026-12-08T10:16:40.919646Z"
+    },
+    {
+      "id": "1bc054a585b5e32260d60a903e245e68",
+      "name": "_dmarc.truprove.reginaldalfret.tech",
+      "type": "TXT",
+      "content": "\"v=DMARC1; p=none;\"",
+      "proxiable": false,
+      "proxied": false,
+      "ttl": 1,
+      "settings": {},
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-12-08T15:41:09.049047Z",
+      "modified_on": "2026-12-08T15:41:09.049047Z"
+    },
+    {
+      "id": "6acb23e3faf5684e1c0b1b2f87b45643",
+      "name": "reginaldalfret.tech",
+      "type": "TXT",
+      "content": "\"google-site-verification=CTL2-tKqcf_j-H2ZbfTVRzZKKi3KZRrPYbNS31S4jpc\"",
+      "proxiable": false,
+      "proxied": false,
+      "ttl": 3600,
+      "settings": {},
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-09-18T20:01:31.959612Z",
+      "modified_on": "2026-09-18T20:01:31.959612Z"
+    },
+    {
+      "id": "cc92ae34e7c9a743a0f0d87ec9c13f14",
+      "name": "resend._domainkey.mail.reginaldalfret.tech",
+      "type": "TXT",
+      "content": "\"p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC7sgM6vAUO67BCEw2NJIeaecMDjYvQWK4BAFT4X8POi+p31LszbZ7jcZiujNTEAuSmOBeYXkODs3AAm3wJhUAHhS0Qr7YJ4qynOsR3YLlJQRFHaH7fhp3LcjzXo6+gEJCHsctBHRwHudTVBPSLQBg4HBkNcthO22gVTbO0YK3d5QIDAQAB\"",
+      "proxiable": false,
+      "proxied": false,
+      "ttl": 3600,
+      "settings": {},
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-12-08T10:08:12.200008Z",
+      "modified_on": "2026-12-08T10:08:12.200008Z"
+    },
+    {
+      "id": "899c22ad8124c0f0813c365c52db609a",
+      "name": "_vercel.reginaldalfret.tech",
+      "type": "TXT",
+      "content": "\"vc-domain-verify=www.reginaldalfret.tech,9e7869dbfb2476749da9,dc\"",
+      "proxiable": false,
+      "proxied": false,
+      "ttl": 600,
+      "settings": {},
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-09-18T06:15:57.062988Z",
+      "modified_on": "2026-09-18T06:15:57.062988Z"
+    },
+    {
+      "id": "0fbc41389273c68cd8f059e9d26a01a1",
+      "name": "_vercel.reginaldalfret.tech",
+      "type": "TXT",
+      "content": "\"vc-domain-verify=reginaldalfret.tech,136a7298f714fb3d71ae,dc\"",
+      "proxiable": false,
+      "proxied": false,
+      "ttl": 600,
+      "settings": {},
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-09-17T11:12:32.282216Z",
+      "modified_on": "2026-09-17T11:12:32.282216Z"
+    },
+    {
+      "id": "a509fa8705fab43ac57ce780c158b82e",
+      "name": "edge.reginaldalfret.tech",
+      "type": "AAAA",
+      "content": "100::",
+      "proxiable": true,
+      "proxied": true,
+      "ttl": 1,
+      "settings": {},
+      "meta": {
+        "origin_worker_id": "466ddf6b0a90a31001370d9300c9a8a7314e82fb",
+        "read_only": true
+      },
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-12-08T14:33:18.407791Z",
+      "modified_on": "2026-12-08T14:33:18.407791Z"
+    }
+  ],
+  "custom_domains": [
+    {
+      "id": "466ddf6b0a90a31001370d9300c9a8a7314e82fb",
+      "zone_id": "6223bc855c06533945e0486a5d1a7c1f",
+      "zone_name": "reginaldalfret.tech",
+      "hostname": "edge.reginaldalfret.tech",
+      "service": "truprove-edge",
+      "environment": "production",
+      "cert_id": "8cb68204-11c2-45a6-a894-b8c56bebc60c",
+      "previews_enabled": false,
+      "enabled": true
+    }
+  ],
+  "worker_versions": [
+    {
+      "id": "8f2c3509-41ea-46bc-9ea9-1aac9202c2b4",
+      "number": 1,
+      "metadata": {
+        "created_on": "2026-12-24T13:46:44.525979Z",
+        "source": "wrangler",
+        "author_id": "86c432bb03f5c3e28111a6456b7e7209",
+        "author_email": "reginaldalfret@gmail.com",
+        "has_preview": true
+      },
+      "annotations": {
+        "workers/triggered_by": "upload"
+      }
+    }
+  ]
+}
