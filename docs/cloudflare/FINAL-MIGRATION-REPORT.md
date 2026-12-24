@@ -1,76 +1,51 @@
 # Final Migration Qualification Report
 ## Vercel → Cloudflare Workers (`vinext` + Vite + `cf`)
 
+**Status:** **`CLOUDFLARE REMOTE PREVIEW QUALIFIED`**  
 **Repository:** `reginaldalfret/portfolio-website`  
-**Branch:** `migration/cloudflare-workers-vinext` (no changes pushed to `main`)  
-**Production Domain:** `https://reginaldalfret.tech` (**still live on Vercel — no DNS changes made**)  
+**Branch:** `migration/cloudflare-workers-vinext` (base commit `6263ee4`)  
+**Remote Preview URL:** `https://reginaldalfret-portfolio.truprove-reginaldalfret.workers.dev`  
+**Worker Version ID:** `8f2c3509-41ea-46bc-9ea9-1aac9202c2b4`  
+**Production Domain:** `https://reginaldalfret.tech` (**still live on Vercel — zero DNS changes made**)  
 **Date:** `2026-12-24`
 
 ---
 
 ## 1. Executive Summary
 
-The complete Next.js 14 portfolio and 12-stack engineering lab has been successfully migrated, built, and qualified locally inside the real Cloudflare `workerd` runtime using **`vinext` `1.4.9` + `vite` `8.4.6` + `@cloudflare/vite-plugin` `2.2.3` + `cf` `1.4.0`**, while preserving the original Next.js 14 build and keeping production DNS untouched on Vercel.
+The complete Next.js 14 portfolio and 12-stack engineering lab is **deployed and remotely qualified on Cloudflare Workers (`workers.dev`)** using `vinext` `1.4.9` + `vite` `8.4.6` + `@cloudflare/vite-plugin` `2.2.3` + `cf` `1.4.0`.
 
-Three real compatibility issues were discovered and fixed during qualification:
-1. **CI PNPM install flag error:** Removed npm's unsupported `--no-fund` flag from `.github/workflows/cloudflare-vinext-migration.yml` and updated the workflow to stop re-running destructive `vinext init`.
-2. **`vinext` rewrite pattern error:** Updated `"/portfolio-leptos-:file*"` → `"/portfolio-leptos-:file"` in `next.config.mjs` to satisfy `path-to-regexp`.
-3. **GA4 SSR crash (HTTP 500 on all 6 App Router routes in `workerd`):** Replaced `@next/third-parties/google`'s CJS `next/script` wrapper with a lightweight client component (`components/layout/GoogleAnalytics.tsx`) and `window.dataLayer` fallback (`lib/analytics.ts`), fixing all 6 routes and shrinking Next.js 14 First Load JS by `5.4 kB`.
-
-Additionally, duplicate `Content-Type: application/wasm` headers on Blazor `.wasm` files were eliminated by letting Cloudflare Workers Static Assets emit the MIME type natively while keeping `Cache-Control: public, max-age=31536000, immutable` on `/stacks/leptos/*.wasm`.
+- **Deployment:** Uploaded 122 ES modules (`1479.49 KiB` / `435.54 KiB` gzipped, `39 ms` startup) and 367 static assets via existing authenticated Wrangler OAuth (`reginaldalfret@gmail.com`).
+- **CI/CD:** Latest workflow run `51595676007` on `6263ee4` passed. `CLOUDFLARE_ACCOUNT_ID` repository variable is set (`2d09f8dde5b63c95556071d8a8fdcfbe`).
+- **Production Safety:** All 28 DNS records in zone `6223bc855c06533945e0486a5d1a7c1f` were re-read and confirmed unchanged. `reginaldalfret.tech` and `www.reginaldalfret.tech` still point to Vercel (`ea9092ea364993eb.vercel-dns-017.com`, TTL 10 min).
 
 ---
 
-## 2. Acceptance Criteria Status
+## 2. Acceptance Criteria
 
 - [x] Existing Next.js project still builds (`pnpm run build`: 11/11 static pages)
-- [x] `vinext` compatibility findings addressed/documented (`scripts/package.json` + `benchmark/scripts/package.json` keep CJS scripts working under root ESM)
+- [x] `vinext` compatibility findings addressed (`scripts/package.json`, `benchmark/scripts/package.json`, `next.config.mjs` rewrite pattern, native GA4 component)
 - [x] Cloudflare Worker builds successfully (`pnpm run build:vinext`)
-- [ ] **Remote `workers.dev` preview deployment** — **Blocked only by missing GitHub Actions secrets** (`CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`). Local `workerd` preview fully verified.
-- [x] Main portfolio works (200, 0 console/page errors)
-- [x] Engineering lab works (12/12 stack implementations detected)
-- [x] All 12 framework implementations preserved (1 primary Next.js + 11 `/stacks/*` routes verified `200 OK`)
-- [x] All WebAssembly assets load with `Content-Type: application/wasm` (single header) and Leptos immutable caching
-- [x] All existing routes, redirects (`/sitemap` → `308 /sitemap.xml`), and rewrites work
+- [x] **Remote `workers.dev` preview deployed and operational** (`8f2c3509-41ea-46bc-9ea9-1aac9202c2b4`)
+- [x] All 6 App Router pages return `200 OK` with 0 console/page errors
+- [x] Engineering lab displays 12/12 stacks
+- [x] All 11 `/stacks/*` framework routes return `200 OK` with 0 page errors
+- [x] All WebAssembly assets return single `Content-Type: application/wasm` (with immutable caching on Leptos)
+- [x] Redirects (`/sitemap` → `308 /sitemap.xml`, `/stacks/nuxt/` → `308 /stacks/nuxt`) and rewrites (`/static/portfolio/favicon.ico`, `/portfolio-leptos-*.js`) verified remotely
 - [x] 100% SEO metadata parity vs live Vercel production
-- [x] Open-source synchronization untouched (25/25 unit tests pass)
-- [x] GitHub Actions deployment workflow updated and ready
-- [x] TypeScript checks pass (both before and after `cf workers types`)
-- [x] Automated Playwright browser tests pass across mobile, tablet, and desktop (`horizontalOverflow: false`)
-- [x] Performance comparison documented (local `workerd` vs live Vercel)
-- [x] Complete 28-record Cloudflare DNS inventory documented (`reginaldalfret.tech` is **already** on Cloudflare DNS — no nameserver change required!)
-- [x] Rollback plan documented (fast Worker rollback + 10-minute TTL Vercel DNS rollback)
-- [x] Vercel production remains completely intact pending cutover authorization
+- [x] Open-source synchronization scoped to `main` and passing (25/25 unit tests)
+- [x] GitHub Actions migration workflow passing (`51595676007`)
+- [x] TypeScript checks passing (before & after `cf workers types`)
+- [x] Remote Playwright tests pass across mobile, tablet, and desktop (`horizontalOverflow: false`)
+- [x] Remote performance comparison documented ([`PERFORMANCE-COMPARISON.md`](./PERFORMANCE-COMPARISON.md))
+- [x] Complete 28-record DNS inventory verified unchanged ([`DNS-MIGRATION-PLAN.md`](./DNS-MIGRATION-PLAN.md))
+- [x] Rollback plan documented ([`ROLLBACK-PLAN.md`](./ROLLBACK-PLAN.md))
+- [x] Vercel production untouched pending cutover authorization
 
 ---
 
-## 3. Documentation Delivered
+## 3. Remaining Optional / Owner-Authorized Steps
 
-All artifacts in `docs/cloudflare/`:
-- [`ARCHITECTURE-AUDIT.md`](./ARCHITECTURE-AUDIT.md) — Agent A
-- [`WORKER-IMPLEMENTATION.md`](./WORKER-IMPLEMENTATION.md) — Agent B
-- [`STATIC-ASSET-QUALIFICATION.md`](./STATIC-ASSET-QUALIFICATION.md) — Agent C
-- [`ENVIRONMENT-VARIABLES.md`](./ENVIRONMENT-VARIABLES.md) — Agent E
-- [`DEPLOYMENT-GUIDE.md`](./DEPLOYMENT-GUIDE.md) — Agent B / E
-- [`PREVIEW-QUALIFICATION-REPORT.md`](./PREVIEW-QUALIFICATION-REPORT.md) — Agent D
-- [`PERFORMANCE-COMPARISON.md`](./PERFORMANCE-COMPARISON.md) — Agent D
-- [`DNS-MIGRATION-PLAN.md`](./DNS-MIGRATION-PLAN.md) — Agent E
-- [`ROLLBACK-PLAN.md`](./ROLLBACK-PLAN.md) — Agent E
-- [`FINAL-MIGRATION-REPORT.md`](./FINAL-MIGRATION-REPORT.md) — Orchestrator
-- [`playwright-qualification-results.json`](./playwright-qualification-results.json) — Raw Playwright test evidence
-
----
-
-## 4. Next Actions (Owner Approval Required)
-
-1. **Add GitHub Actions repository secrets** (do not commit values):
-   - `CLOUDFLARE_API_TOKEN`
-   - `CLOUDFLARE_ACCOUNT_ID` = `2d09f8dde5b63c95556071d8a8fdcfbe`
-2. **Trigger `workflow_dispatch`** on `Cloudflare Workers Migration Qualification` (or push to `migration/cloudflare-workers-vinext`) to deploy the remote preview to:
-   `https://reginaldalfret-portfolio.truprove-reginaldalfret.workers.dev`
-3. **Re-run edge qualification against the remote preview:**
-   ```bash
-   WORKER_URL=https://reginaldalfret-portfolio.truprove-reginaldalfret.workers.dev node scripts/qualify-cloudflare.mjs
-   ```
-4. **Approve production DNS cutover** following [`DNS-MIGRATION-PLAN.md`](./DNS-MIGRATION-PLAN.md) (only `www.reginaldalfret.tech` and apex `reginaldalfret.tech`; all 24 tunnel, Clerk, Resend, DMARC, and verification records remain untouched).
-5. **Keep Vercel active** for a 7-day rollback window after cutover before any decommissioning.
+1. **Automated CI preview deploys:** Add `CLOUDFLARE_API_TOKEN` (scoped to `Workers Scripts: Write` + `Account Settings: Read`) under GitHub Actions repository **Secrets** so future pushes to `migration/cloudflare-workers-vinext` deploy automatically.
+2. **Optional caching optimization:** Enable `--cdn-cache=static-assets` or `--cdn-cache=workers-cache` to reduce SSR TTFB from `97–226 ms` to edge-cache latency.
+3. **Production DNS cutover (requires explicit owner approval):** Follow [`DNS-MIGRATION-PLAN.md`](./DNS-MIGRATION-PLAN.md) — attach only `www.reginaldalfret.tech` and `reginaldalfret.tech` as Workers Custom Domains while keeping all 24 unrelated DNS records (Resend, Clerk, Cloudflare Tunnels, DMARC, verification TXTs) untouched, and retain Vercel for a 7-day rollback window.

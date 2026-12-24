@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-24T13:28:48.587Z",
-  "workerBase": "http://localhost:4173",
+  "timestamp": "2026-12-24T13:47:12.775Z",
+  "workerBase": "https://reginaldalfret-portfolio.truprove-reginaldalfret.workers.dev",
   "vercelBase": "https://reginaldalfret.tech",
   "workerAppRoutes": [
     {
       "route": "/",
       "status": 200,
-      "wallMs": 593,
-      "ttfbMs": 87,
-      "dclMs": 175,
-      "loadMs": 520,
-      "fcpMs": null,
-      "transferBytes": 170638,
+      "wallMs": 1414,
+      "ttfbMs": 198,
+      "dclMs": 987,
+      "loadMs": 0,
+      "fcpMs": 1972,
+      "transferBytes": 35283,
       "seo": {
         "title": "Reginald Alfret V — Open-Source Contributor · AI & DS Engineer · Software Developer",
         "descLen": 137,
@@ -28,12 +28,12 @@
     {
       "route": "/about",
       "status": 200,
-      "wallMs": 484,
-      "ttfbMs": 13,
-      "dclMs": 56,
-      "loadMs": 143,
-      "fcpMs": null,
-      "transferBytes": 90167,
+      "wallMs": 818,
+      "ttfbMs": 226,
+      "dclMs": 405,
+      "loadMs": 479,
+      "fcpMs": 532,
+      "transferBytes": 16505,
       "seo": {
         "title": "About Reginald Alfret V — Open-Source Contributor · AI & DS Engineer · Software Developer",
         "descLen": 216,
@@ -45,17 +45,22 @@
       },
       "consoleErrors": [],
       "pageErrors": [],
-      "failedRequests": []
+      "failedRequests": [
+        {
+          "url": "https://reginaldalfret-portfolio.truprove-reginaldalfret.workers.dev/_next/static/chunks/DsoFEGXD.js",
+          "failure": "net::ERR_ABORTED"
+        }
+      ]
     },
     {
       "route": "/lab",
       "status": 200,
-      "wallMs": 710,
-      "ttfbMs": 17,
-      "dclMs": 289,
-      "loadMs": 328,
-      "fcpMs": null,
-      "transferBytes": 84437,
+      "wallMs": 655,
+      "ttfbMs": 115,
+      "dclMs": 239,
+      "loadMs": 319,
+      "fcpMs": 356,
+      "transferBytes": 11176,
       "seo": {
         "title": "12 Stacks. 1 Product. — Polyglot Engineering Lab | Reginald Alfret",
         "descLen": 238,
@@ -67,17 +72,22 @@
       },
       "consoleErrors": [],
       "pageErrors": [],
-      "failedRequests": []
+      "failedRequests": [
+        {
+          "url": "https://reginaldalfret-portfolio.truprove-reginaldalfret.workers.dev/?_rsc=pLJGGFQyJAB1jrj8",
+          "failure": "net::ERR_ABORTED"
+        }
+      ]
     },
     {
       "route": "/projects/301-super-ai-agents",
       "status": 200,
-      "wallMs": 464,
-      "ttfbMs": 13,
-      "dclMs": 51,
-      "loadMs": 125,
-      "fcpMs": null,
-      "transferBytes": 71552,
+      "wallMs": 687,
+      "ttfbMs": 132,
+      "dclMs": 269,
+      "loadMs": 383,
+      "fcpMs": 308,
+      "transferBytes": 13744,
       "seo": {
         "title": "301 Super AI Agents — Sovereign Multi-Agent AI Platform | Reginald Alfret V",
         "descLen": 229,
@@ -89,17 +99,22 @@
       },
       "consoleErrors": [],
       "pageErrors": [],
-      "failedRequests": []
+      "failedRequests": [
+        {
+          "url": "https://reginaldalfret-portfolio.truprove-reginaldalfret.workers.dev/?_rsc=PwCnoGb43iSoBch4",
+          "failure": "net::ERR_ABORTED"
+        }
+      ]
     },
     {
       "route": "/projects/ai-crop-recommendation",
       "status": 200,
-      "wallMs": 493,
-      "ttfbMs": 16,
-      "dclMs": 79,
-      "loadMs": 94,
-      "fcpMs": 140,
-      "transferBytes": 69975,
+      "wallMs": 1302,
+      "ttfbMs": 768,
+      "dclMs": 883,
+      "loadMs": 969,
+      "fcpMs": 916,
+      "transferBytes": 13741,
       "seo": {
         "title": "AI Crop Recommendation — Agri-Intelligence Engine | Reginald Alfret V",
         "descLen": 212,
@@ -113,7 +128,7 @@
       "pageErrors": [],
       "failedRequests": [
         {
-          "url": "http://localhost:4173/?_rsc=7eT-MgwK83Ek76dn",
+          "url": "https://reginaldalfret-portfolio.truprove-reginaldalfret.workers.dev/?_rsc=7eT-MgwK83Ek76dn",
           "failure": "net::ERR_ABORTED"
         }
       ]
@@ -121,12 +136,12 @@
     {
       "route": "/projects/tor-unveil",
       "status": 200,
-      "wallMs": 495,
-      "ttfbMs": 11,
-      "dclMs": 75,
-      "loadMs": 99,
-      "fcpMs": 104,
-      "transferBytes": 69856,
+      "wallMs": 653,
+      "ttfbMs": 97,
+      "dclMs": 235,
+      "loadMs": 308,
+      "fcpMs": 260,
+      "transferBytes": 13662,
       "seo": {
         "title": "TOR-UNVEIL — Dark Web AI Cybercriminal Tracker | Reginald Alfret V",
         "descLen": 220,
@@ -145,11 +160,11 @@
     {
       "route": "/",
       "status": 200,
-      "wallMs": 1175,
-      "ttfbMs": 47,
-      "dclMs": 767,
-      "loadMs": 767,
-      "fcpMs": 772,
+      "wallMs": 979,
+      "ttfbMs": 45,
+      "dclMs": 572,
+      "loadMs": 685,
+      "fcpMs": 608,
       "transferBytes": 33792,
       "seo": {
         "title": "Reginald Alfret V — Open-Source Contributor · AI & DS Engineer · Software Developer",
@@ -167,11 +182,11 @@
     {
       "route": "/about",
       "status": 200,
-      "wallMs": 777,
-      "ttfbMs": 50,
-      "dclMs": 369,
-      "loadMs": 455,
-      "fcpMs": 472,
+      "wallMs": 542,
+      "ttfbMs": 70,
+      "dclMs": 133,
+      "loadMs": 235,
+      "fcpMs": 224,
       "transferBytes": 15459,
       "seo": {
         "title": "About Reginald Alfret V — Open-Source Contributor · AI & DS Engineer · Software Developer",
@@ -189,11 +204,11 @@
     {
       "route": "/lab",
       "status": 200,
-      "wallMs": 846,
-      "ttfbMs": 64,
-      "dclMs": 436,
-      "loadMs": 521,
-      "fcpMs": 492,
+      "wallMs": 536,
+      "ttfbMs": 44,
+      "dclMs": 120,
+      "loadMs": 177,
+      "fcpMs": 180,
       "transferBytes": 10324,
       "seo": {
         "title": "12 Stacks. 1 Product. — Polyglot Engineering Lab | Reginald Alfret",
@@ -211,11 +226,11 @@
     {
       "route": "/projects/301-super-ai-agents",
       "status": 200,
-      "wallMs": 743,
-      "ttfbMs": 52,
-      "dclMs": 329,
-      "loadMs": 411,
-      "fcpMs": 376,
+      "wallMs": 777,
+      "ttfbMs": 64,
+      "dclMs": 365,
+      "loadMs": 791,
+      "fcpMs": 404,
       "transferBytes": 12647,
       "seo": {
         "title": "301 Super AI Agents — Sovereign Multi-Agent AI Platform | Reginald Alfret V",
@@ -233,11 +248,11 @@
     {
       "route": "/projects/ai-crop-recommendation",
       "status": 200,
-      "wallMs": 734,
-      "ttfbMs": 50,
-      "dclMs": 315,
-      "loadMs": 377,
-      "fcpMs": 356,
+      "wallMs": 560,
+      "ttfbMs": 65,
+      "dclMs": 130,
+      "loadMs": 209,
+      "fcpMs": 168,
       "transferBytes": 12659,
       "seo": {
         "title": "AI Crop Recommendation — Agri-Intelligence Engine | Reginald Alfret V",
@@ -255,11 +270,11 @@
     {
       "route": "/projects/tor-unveil",
       "status": 200,
-      "wallMs": 742,
-      "ttfbMs": 48,
-      "dclMs": 327,
-      "loadMs": 385,
-      "fcpMs": 368,
+      "wallMs": 573,
+      "ttfbMs": 44,
+      "dclMs": 145,
+      "loadMs": 191,
+      "fcpMs": 208,
       "transferBytes": 12584,
       "seo": {
         "title": "TOR-UNVEIL — Dark Web AI Cybercriminal Tracker | Reginald Alfret V",
@@ -279,7 +294,7 @@
     {
       "route": "/stacks/nuxt",
       "status": 200,
-      "wallMs": 1639,
+      "wallMs": 1215,
       "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Nuxt 3 & Vue 3)",
       "consoleErrors": [
         "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
@@ -290,7 +305,7 @@
     {
       "route": "/stacks/django",
       "status": 200,
-      "wallMs": 656,
+      "wallMs": 748,
       "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Django 6 & Python 3.13)",
       "consoleErrors": [
         "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
@@ -301,7 +316,7 @@
     {
       "route": "/stacks/springboot",
       "status": 200,
-      "wallMs": 614,
+      "wallMs": 780,
       "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Spring Boot 3 & Java 21)",
       "consoleErrors": [
         "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
@@ -312,7 +327,7 @@
     {
       "route": "/stacks/laravel",
       "status": 200,
-      "wallMs": 612,
+      "wallMs": 712,
       "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Laravel 11/12 & PHP 8.4)",
       "consoleErrors": [
         "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
@@ -323,7 +338,7 @@
     {
       "route": "/stacks/rails",
       "status": 200,
-      "wallMs": 627,
+      "wallMs": 869,
       "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Ruby on Rails 8 & Ruby 3.4)",
       "consoleErrors": [
         "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
@@ -334,7 +349,7 @@
     {
       "route": "/stacks/angular",
       "status": 200,
-      "wallMs": 631,
+      "wallMs": 813,
       "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Angular 19/22 & TypeScript 6.0)",
       "consoleErrors": [
         "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
@@ -345,7 +360,7 @@
     {
       "route": "/stacks/blazor",
       "status": 200,
-      "wallMs": 596,
+      "wallMs": 1228,
       "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Blazor .NET 8 WASM & C#)",
       "consoleErrors": [
         "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
@@ -356,7 +371,7 @@
     {
       "route": "/stacks/buffalo",
       "status": 200,
-      "wallMs": 631,
+      "wallMs": 1070,
       "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Go Buffalo & Go 1.27)",
       "consoleErrors": [
         "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
@@ -367,7 +382,7 @@
     {
       "route": "/stacks/leptos",
       "status": 200,
-      "wallMs": 626,
+      "wallMs": 924,
       "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Rust Leptos 0.7 & WASM)",
       "consoleErrors": [
         "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
@@ -378,7 +393,7 @@
     {
       "route": "/stacks/jaspr",
       "status": 200,
-      "wallMs": 598,
+      "wallMs": 773,
       "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Jaspr & Dart Web 3.13)",
       "consoleErrors": [
         "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
@@ -389,7 +404,7 @@
     {
       "route": "/stacks/vapor",
       "status": 200,
-      "wallMs": 594,
+      "wallMs": 718,
       "title": "Reginald Alfret V | Open-Source Contributor · AI & DS Engineer (Vapor 4 & Swift 6.0)",
       "consoleErrors": [
         "Error: <path> attribute d: Expected number, \"…46 16.754 7.773 C 16.754 8.353 1…\"."
